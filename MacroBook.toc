@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Macro Book
+## Notes: A book of ready-made macros. Pick one, tweak it if you like, and create it with one click.
+## Author: JeanBob Eerste
+## Version: @project-version@
+## IconTexture: Interface\Icons\INV_Misc_Book_09
+## SavedVariables: MacroBookDB
+## AddonCompartmentFunc: MacroBook_Toggle
+
+Style.lua
+Data.lua
+Core.lua
