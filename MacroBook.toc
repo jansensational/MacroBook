@@ -4,6 +4,7 @@
 ## Author: JeanBob Eerste
 ## Version: @project-version@
 ## X-Curse-Project-ID: 1852547
+## X-Wago-ID: QKyqgvK7
 ## IconTexture: Interface\Icons\INV_Misc_Book_09
 ## SavedVariables: MacroBookDB
 ## AddonCompartmentFunc: MacroBook_Toggle
